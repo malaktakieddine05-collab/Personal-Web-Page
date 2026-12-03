@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eden Civilization</title>
+<style>
+  :root {
+    --green-deep: #1b4332;
+    --green-mid: #2d6a4f;
+    --green-light: #95d5b2;
+    --cream: #f8f5ec;
+    --text: #1a1a1a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  header {
+    background: var(--green-deep);
+    color: var(--cream);
+    padding: 60px 24px;
+    text-align: center;
+  }
+  header h1 { font-size: 2.6rem; letter-spacing: 2px; margin-bottom: 12px; }
+  header p { font-size: 1.1rem; font-style: italic; color: var(--green-light); }
+  nav {
+    background: var(--green-mid);
+    padding: 18px 24px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    list-style: none;
+  }
+  nav a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  nav a:hover { color: var(--green-light); }
+  main { max-width: 1100px; margin: 0 auto; padding: 40px 24px 80px; }
+  section { margin-bottom: 72px; }
+  section h2 {
+    font-size: 1.8rem;
+    color: var(--green-deep);
+    border-bottom: 2px solid var(--green-light);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+  section p { margin-bottom: 16px; }
+
+  /* 3x larger frame, image fills it automatically */
+  .image-frame {
+    width: 100%;
+    height: 840px;
+    border: 2px solid var(--green-mid);
+    border-radius: 8px;
+    background: #eef3ec;
+    margin: 28px 0;
+    overflow: hidden;
+  }
+  .image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--green-mid);
+    border: 2px solid var(--green-mid);
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 24px 0;
+  }
+  .comparison > div { background: var(--cream); padding: 18px; }
+  .comparison .head {
+    background: var(--green-deep);
+    color: var(--cream);
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+  }
+  footer {
+    background: var(--green-deep);
+    color: var(--green-light);
+    text-align: center;
+    padding: 30px 24px;
+    font-size: 0.9rem;
+    font-style: italic;
+  }
+  @media (max-width: 640px) {
+    header h1 { font-size: 1.9rem; }
+    .comparison { grid-template-columns: 1fr; }
+    nav ul { gap: 14px; }
+    .image-frame { height: 480px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Eden Civilization</h1>
+  <p>An eco-friendly version of stewardship — a new global way of life</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#principles">Principles</a></li>
+    <li><a href="#comparison">Comparison</a></li>
+    <li><a href="#energy">Energy</a></li>
+    <li><a href="#biomimicry">Biomimicry</a></li>
+    <li><a href="#stewardship">Stewardship</a></li>
+    <li><a href="#path">The Path</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section id="vision">
+    <h2>Vision</h2>
+    <p>Eden Civilization is a proposal for a new global way of life — one that works with nature instead of against it. It is not a rejection of technology, but a redirection of it. The tools exist. The question is what they are pointed at.</p>
+    <p>While the current system focuses on profit, industry, marketing and power, Eden Civilization focuses on ecology, sustainability, stewardship and biomimicry. The goal is simple: turn everything green.</p>
+
+    <div class="image-frame">
+      <img src="1.jpg" alt="Vision image">
+    </div>
+  </section>
+
+  <section id="principles">
+    <h2>Core Principles</h2>
+    <p><strong>Ecology first.</strong> Every system is judged by its impact on living ecosystems, not by its output alone.</p>
+    <p><strong>Sustainability over growth.</strong> Success is measured in resilience and balance, not quarterly profit.</p>
+    <p><strong>Stewardship, not ownership.</strong> The role of a person is to care for what they use, not to control it.</p>
+    <p><strong>Biomimicry as design.</strong> Nature has already solved most problems. The task is to learn from it.</p>
+
+    <div class="image-frame">
+      <img src="2.jpg" alt="Principles image">
+    </div>
+  </section>
+
+  <section id="comparison">
+    <h2>Eden Civilization vs. the Current System</h2>
+
+    <div class="comparison">
+      <div class="head">Current System</div>
+      <div class="head">Eden Civilization</div>
+      <div>Profit, industry, marketing, power</div>
+      <div>Ecology, sustainability, stewardship, biomimicry</div>
+      <div>Nuclear power, breakthrough tech, extraction</div>
+      <div>Renewable energy, Tesla's theories, biomimicry</div>
+      <div>GDP and quarterly growth</div>
+      <div>Sustainability and long-term resilience</div>
+      <div>Nature as resource to extract and control</div>
+      <div>Nature as model to learn from and work with</div>
+      <div>Technology replaces human labor</div>
+      <div>Technology mimics natural systems</div>
+      <div>Short-term: reports, election cycles</div>
+      <div>Long-term: generations, planetary health</div>
+      <div>Ownership and control</div>
+      <div>Caretaking and responsibility</div>
+      <div>Progress = more output, more consumption</div>
+      <div>Progress = more balance, more resilience</div>
+    </div>
+
+    <div class="image-frame">
+      <img src="4.jpg" alt="Comparison image">
+    </div>
+  </section>
+
+  <section id="energy">
+    <h2>Energy</h2>
+    <p>The current system invests in nuclear power and breakthrough technologies that concentrate power. Eden Civilization invests in renewable energy — solar, wind, water — and in the principles Tesla theorized: energy that is abundant, distributed, and accessible.</p>
+    <p>The goal is not to use less energy. The goal is to use energy that regenerates.</p>
+
+    <div class="image-frame">
+      <img src="8.jpg" alt="Energy image">
+    </div>
+  </section>
+
+  <section id="biomimicry">
+    <h2>Biomimicry</h2>
+    <p>Nature has been engineering for billions of years. Biomimicry is the practice of learning from that engineering instead of competing with it. Buildings that cool themselves like termite mounds. Materials that self-repair like skin. Systems that cycle waste like forests.</p>
+    <p>In Eden Civilization, biomimicry is not a design trend. It is the design principle.</p>
+
+    <div class="image-frame">
+      <img src="3.jpg" alt="Biomimicry image">
+    </div>
+  </section>
+
+  <section id="stewardship">
+    <h2>Stewardship</h2>
+    <p>The word "stewardship" is the center of Eden Civilization. It means care without ownership — responsibility for something you did not create and do not control. A steward of land, of water, of technology, of the future.</p>
+    <p>The current system treats the world as property. Eden Civilization treats it as a trust.</p>
+
+    <div class="image-frame">
+      <img src="5.jpg" alt="Stewardship image">
+    </div>
+  </section>
+
+  <section id="path">
+    <h2>The Path</h2>
+    <p>This civilization will not be built by governments or corporations. It will be built by people who learn the skills — programming, science, business — and point them at life instead of profit.</p>
+    <p>The book taught the skills. Now the skills build the world.</p>
+
+    <div class="image-frame">
+      <img src="7.jpg" alt="The Path image">
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Eden Civilization — an eco-friendly version of stewardship
+</footer>
+
+</body>
+</html>
+```
